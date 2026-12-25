@@ -1,0 +1,501 @@
+order_id,customer_id,order_date,amount,quantity,discount_pct,product_category,payment_method,location,acquisition_channel,signup_date,support_tickets,satisfaction_score,email_opt_in,returned
+ORD-109677,CUST-00814,2026-12-17,315.18,1,0.0,Electronics,Credit Card,"New York, US",Paid Social,2025-04-07,0,4.62,1,0
+ORD-110739,CUST-00910,2026-12-17,93.2,2,0.0,Subscription Box,PayPal,"Austin, US",Direct,2025-05-15,0,5.0,1,0
+ORD-111246,CUST-00954,2026-12-17,158.79,2,0.0,Apparel,Credit Card,"Berlin, DE",Paid Social,2025-05-26,1,4.76,1,0
+ORD-111399,CUST-00965,2026-12-17,39.17,2,15.0,Books & Media,Debit Card,"Manchester, UK",Organic Search,2026-01-11,0,4.28,1,0
+ORD-111520,CUST-00976,2026-12-17,200.9,1,0.0,Sports & Outdoors,Buy Now Pay Later,"Vancouver, CA",Direct,2024-10-22,0,2.45,1,0
+ORD-112667,CUST-01082,2026-12-17,155.48,2,0.0,Sports & Outdoors,Credit Card,"Mumbai, IN",Organic Search,2025-08-18,0,5.0,0,0
+ORD-114710,CUST-01238,2026-12-17,26.62,1,0.0,Books & Media,Credit Card,"Bengaluru, IN",Paid Social,2025-01-01,0,4.33,1,0
+ORD-115601,CUST-01318,2026-12-17,169.42,3,10.0,Home & Kitchen,Credit Card,"Mumbai, IN",Paid Social,2025-06-07,1,3.41,1,0
+ORD-115919,CUST-01340,2026-12-17,148.95,2,0.0,Beauty & Wellness,Credit Card,"Toronto, CA",Affiliate,2024-08-06,0,4.8,1,0
+ORD-116325,CUST-01370,2026-12-17,78.2,2,10.0,Beauty & Wellness,Credit Card,"Vancouver, CA",Paid Social,2025-03-23,0,4.37,1,0
+ORD-116501,CUST-01387,2026-12-17,75.8,1,0.0,Home & Kitchen,Credit Card,"Toronto, CA",Referral,2025-06-24,0,4.87,1,0
+ORD-116807,CUST-01429,2026-12-17,56.37,1,5.0,Apparel,Debit Card,"Chicago, US",Direct,2026-08-05,0,3.3,1,0
+ORD-116926,CUST-01438,2026-12-17,33.14,2,0.0,Books & Media,Credit Card,"Singapore, SG",Paid Social,2025-12-17,2,2.39,0,0
+ORD-117299,CUST-01468,2026-12-17,58.6,2,0.0,Books & Media,UPI / Digital Wallet,"San Francisco, US",Affiliate,2025-02-03,2,4.37,1,0
+ORD-117888,CUST-01516,2026-12-17,40.32,1,0.0,Beauty & Wellness,UPI / Digital Wallet,"Sydney, AU",Organic Search,2025-06-16,0,4.44,1,1
+ORD-118553,CUST-01572,2026-12-17,387.48,2,0.0,Home & Kitchen,Credit Card,"Vancouver, CA",Paid Social,2025-04-03,0,4.18,1,0
+ORD-119889,CUST-01688,2026-12-17,63.15,2,5.0,Books & Media,Credit Card,"Seattle, US",Paid Social,2025-03-01,1,3.63,1,0
+ORD-120619,CUST-01756,2026-12-17,237.87,3,0.0,Sports & Outdoors,Credit Card,"Chicago, US",Direct,2025-07-11,0,3.59,1,0
+ORD-121401,CUST-01817,2026-12-17,49.84,1,20.0,Books & Media,Credit Card,"New York, US",Paid Social,2025-06-20,0,4.71,1,0
+ORD-123412,CUST-01987,2026-12-17,259.11,1,10.0,Electronics,Debit Card,"Manchester, UK",Referral,2024-07-05,0,4.58,0,1
+ORD-123713,CUST-02012,2026-12-17,70.13,2,0.0,Subscription Box,UPI / Digital Wallet,"Sydney, AU",Direct,2024-08-30,1,4.36,1,0
+ORD-124847,CUST-02095,2026-12-17,258.36,3,20.0,Electronics,Debit Card,"Toronto, CA",Referral,2025-08-05,0,4.23,0,0
+ORD-125423,CUST-02146,2026-12-17,167.85,1,0.0,Beauty & Wellness,Credit Card,"Vancouver, CA",Referral,2024-08-20,0,4.21,1,0
+ORD-125809,CUST-02186,2026-12-17,80.41,1,0.0,Beauty & Wellness,Credit Card,"Manchester, UK",Organic Search,2026-01-28,0,4.0,1,0
+ORD-126131,CUST-02210,2026-12-17,53.91,4,0.0,Books & Media,UPI / Digital Wallet,"Austin, US",Affiliate,2024-11-15,0,4.32,1,0
+ORD-126279,CUST-02224,2026-12-17,292.6,2,10.0,Electronics,Debit Card,"Mumbai, IN",Paid Social,2026-02-01,1,4.65,1,0
+ORD-126626,CUST-02256,2026-12-17,97.6,4,5.0,Apparel,Buy Now Pay Later,"New York, US",Referral,2025-12-20,1,3.55,1,0
+ORD-127005,CUST-02282,2026-12-17,53.56,1,15.0,Apparel,UPI / Digital Wallet,"Bengaluru, IN",Email Campaign,2025-09-14,0,4.52,1,0
+ORD-127469,CUST-02313,2026-12-17,109.03,1,0.0,Beauty & Wellness,Credit Card,"Chicago, US",Affiliate,2025-12-12,0,3.59,1,0
+ORD-127839,CUST-02346,2026-12-17,93.19,2,20.0,Home & Kitchen,UPI / Digital Wallet,"Manchester, UK",Paid Social,2025-03-04,0,5.0,0,0
+ORD-128677,CUST-02398,2026-12-17,75.59,2,0.0,Beauty & Wellness,PayPal,"Austin, US",Paid Social,2025-12-13,0,3.91,1,0
+ORD-128704,CUST-02399,2026-12-17,77.29,1,0.0,Home & Kitchen,Credit Card,"Austin, US",Organic Search,2024-11-16,1,4.44,1,0
+ORD-130059,CUST-02509,2026-12-17,158.33,1,0.0,Electronics,Credit Card,"Toronto, CA",Email Campaign,2026-01-01,0,3.77,0,0
+ORD-130589,CUST-02552,2026-12-17,85.56,3,0.0,Subscription Box,Credit Card,"Toronto, CA",Paid Social,2025-01-09,1,4.44,1,0
+ORD-131185,CUST-02598,2026-12-17,548.54,3,10.0,Apparel,Debit Card,"San Francisco, US",Email Campaign,2024-11-02,0,5.0,1,0
+ORD-131293,CUST-02605,2026-12-17,71.34,2,0.0,Beauty & Wellness,Debit Card,"Toronto, CA",Organic Search,2024-07-27,0,4.62,1,0
+ORD-131876,CUST-02651,2026-12-17,33.95,1,10.0,Books & Media,Credit Card,"Berlin, DE",Email Campaign,2025-05-05,1,3.78,1,0
+ORD-132025,CUST-02671,2026-12-17,43.42,4,5.0,Books & Media,PayPal,"San Francisco, US",Referral,2025-09-22,0,3.8,1,0
+ORD-132702,CUST-02727,2026-12-17,86.06,2,0.0,Apparel,Credit Card,"Berlin, DE",Organic Search,2024-08-03,2,4.85,0,0
+ORD-132835,CUST-02735,2026-12-17,61.53,1,0.0,Apparel,Credit Card,"London, UK",Direct,2025-04-12,0,3.81,1,0
+ORD-133586,CUST-02802,2026-12-17,74.59,3,5.0,Books & Media,Credit Card,"Manchester, UK",Email Campaign,2025-06-20,1,4.73,1,0
+ORD-135039,CUST-02932,2026-12-17,78.21,1,0.0,Sports & Outdoors,Debit Card,"London, UK",Referral,2025-04-26,0,3.91,0,0
+ORD-135776,CUST-03005,2026-12-17,121.72,2,20.0,Home & Kitchen,Credit Card,"Sydney, AU",Direct,2025-12-17,0,3.98,1,0
+ORD-138568,CUST-03266,2026-12-17,61.9,2,0.0,Apparel,Debit Card,"Vancouver, CA",Direct,2025-05-15,3,2.19,0,0
+ORD-138822,CUST-03286,2026-12-17,24.96,1,10.0,Books & Media,Credit Card,"Sydney, AU",Paid Social,2024-07-19,0,4.85,1,0
+ORD-138906,CUST-03289,2026-12-17,220.68,1,0.0,Electronics,Credit Card,"Mumbai, IN",Organic Search,2024-08-26,0,2.91,1,0
+ORD-139219,CUST-03322,2026-12-17,67.64,1,25.0,Electronics,Credit Card,"Chicago, US",Email Campaign,2025-07-26,0,4.75,1,0
+ORD-139650,CUST-03361,2026-12-17,66.46,2,15.0,Apparel,Credit Card,"Toronto, CA",Email Campaign,2025-11-04,0,3.46,1,0
+ORD-140283,CUST-03407,2026-12-17,120.57,1,20.0,Electronics,Debit Card,"London, UK",Email Campaign,2025-04-07,0,3.8,0,0
+ORD-140618,CUST-03443,2026-12-17,103.74,1,0.0,Apparel,PayPal,"Singapore, SG",Organic Search,2025-11-05,0,3.29,1,0
+ORD-140702,CUST-03454,2026-12-17,49.32,1,5.0,Home & Kitchen,UPI / Digital Wallet,"Singapore, SG",Referral,2026-07-14,1,2.71,1,0
+ORD-140823,CUST-03463,2026-12-17,165.18,1,0.0,Home & Kitchen,UPI / Digital Wallet,"Toronto, CA",Referral,2025-11-16,0,4.89,1,0
+ORD-141035,CUST-03481,2026-12-17,172.93,4,0.0,Electronics,Buy Now Pay Later,"Mumbai, IN",Paid Social,2025-01-28,2,4.04,1,0
+ORD-141434,CUST-03516,2026-12-17,35.05,1,20.0,Beauty & Wellness,Credit Card,"Manchester, UK",Referral,2025-06-22,0,4.17,1,0
+ORD-142027,CUST-03568,2026-12-17,131.39,1,15.0,Electronics,PayPal,"New York, US",Referral,2025-01-18,1,2.9,1,0
+ORD-142778,CUST-03622,2026-12-17,169.7,3,0.0,Sports & Outdoors,Debit Card,"Chicago, US",Organic Search,2025-11-30,0,2.77,1,0
+ORD-143110,CUST-03652,2026-12-17,147.89,2,15.0,Apparel,Debit Card,"Vancouver, CA",Direct,2024-11-15,2,4.48,0,0
+ORD-143449,CUST-03679,2026-12-17,95.45,1,10.0,Home & Kitchen,Credit Card,"Chicago, US",Affiliate,2025-07-10,1,4.24,1,0
+ORD-143487,CUST-03683,2026-12-17,37.27,1,5.0,Beauty & Wellness,UPI / Digital Wallet,"Austin, US",Direct,2025-12-22,0,4.9,1,0
+ORD-143782,CUST-03703,2026-12-17,92.69,2,0.0,Books & Media,UPI / Digital Wallet,"Vancouver, CA",Email Campaign,2024-06-30,0,4.66,1,0
+ORD-144211,CUST-03742,2026-12-17,86.82,2,0.0,Sports & Outdoors,Debit Card,"Singapore, SG",Paid Social,2024-07-19,0,4.7,1,0
+ORD-145407,CUST-03842,2026-12-17,157.85,1,20.0,Sports & Outdoors,Debit Card,"Mumbai, IN",Paid Social,2025-12-17,0,4.04,1,0
+ORD-145648,CUST-03865,2026-12-17,45.9,2,15.0,Beauty & Wellness,PayPal,"Mumbai, IN",Direct,2026-04-09,2,2.46,0,0
+ORD-146195,CUST-03916,2026-12-17,58.96,5,0.0,Subscription Box,Credit Card,"Vancouver, CA",Organic Search,2024-12-26,2,3.66,1,0
+ORD-146470,CUST-03941,2026-12-17,67.94,1,5.0,Beauty & Wellness,Credit Card,"San Francisco, US",Paid Social,2024-11-05,0,4.81,0,0
+ORD-147302,CUST-04009,2026-12-17,67.71,1,10.0,Home & Kitchen,UPI / Digital Wallet,"New York, US",Organic Search,2025-11-06,1,3.29,0,0
+ORD-147604,CUST-04033,2026-12-17,53.43,2,15.0,Apparel,Debit Card,"Seattle, US",Referral,2026-01-30,0,3.13,1,0
+ORD-147766,CUST-04052,2026-12-17,371.53,3,0.0,Sports & Outdoors,Credit Card,"Bengaluru, IN",Email Campaign,2025-10-25,3,3.58,1,0
+ORD-148660,CUST-04142,2026-12-17,372.32,3,0.0,Electronics,Credit Card,"Austin, US",Referral,2025-10-19,0,4.42,0,0
+ORD-149352,CUST-04191,2026-12-17,52.82,4,15.0,Books & Media,PayPal,"Bengaluru, IN",Organic Search,2025-01-11,0,3.56,1,0
+ORD-149451,CUST-04197,2026-12-17,78.94,3,0.0,Apparel,Debit Card,"Austin, US",Email Campaign,2025-02-21,0,4.51,1,0
+ORD-149970,CUST-04230,2026-12-17,301.57,1,0.0,Electronics,Debit Card,"San Francisco, US",Organic Search,2025-05-05,0,3.47,0,0
+ORD-151076,CUST-04346,2026-12-17,134.21,4,0.0,Sports & Outdoors,Credit Card,"Berlin, DE",Referral,2025-10-12,0,4.88,1,0
+ORD-151677,CUST-04395,2026-12-17,65.52,1,0.0,Home & Kitchen,Credit Card,"Bengaluru, IN",Affiliate,2025-04-07,1,4.07,1,0
+ORD-152106,CUST-04437,2026-12-17,253.71,3,10.0,Electronics,Credit Card,"Austin, US",Direct,2025-11-19,1,3.28,0,0
+ORD-152856,CUST-04487,2026-12-17,136.02,2,0.0,Sports & Outdoors,Credit Card,"Vancouver, CA",Affiliate,2024-11-07,2,4.37,1,0
+ORD-153008,CUST-04495,2026-12-17,344.04,5,0.0,Electronics,Debit Card,"Chicago, US",Affiliate,2025-09-05,0,4.92,1,0
+ORD-153351,CUST-04522,2026-12-17,180.33,3,0.0,Apparel,UPI / Digital Wallet,"Berlin, DE",Paid Social,2025-05-19,0,4.54,1,0
+ORD-153863,CUST-04566,2026-12-17,43.49,2,0.0,Beauty & Wellness,UPI / Digital Wallet,"Seattle, US",Direct,2025-09-01,0,3.09,0,0
+ORD-154150,CUST-04588,2026-12-17,386.22,3,0.0,Electronics,Debit Card,"Manchester, UK",Direct,2024-11-02,0,3.74,1,0
+ORD-155161,CUST-04686,2026-12-17,55.33,2,15.0,Beauty & Wellness,Credit Card,"London, UK",Paid Social,2024-08-26,0,4.77,1,0
+ORD-155437,CUST-04711,2026-12-17,69.8,3,0.0,Beauty & Wellness,Credit Card,"Chicago, US",Organic Search,2025-06-30,0,4.26,1,0
+ORD-155603,CUST-04725,2026-12-17,107.01,4,10.0,Beauty & Wellness,Debit Card,"Chicago, US",Direct,2025-12-20,0,4.83,1,0
+ORD-156136,CUST-04783,2026-12-17,338.44,2,0.0,Home & Kitchen,Debit Card,"Toronto, CA",Email Campaign,2025-12-25,0,4.78,1,0
+ORD-156235,CUST-04792,2026-12-17,194.58,2,0.0,Home & Kitchen,Credit Card,"Manchester, UK",Organic Search,2025-01-13,2,3.19,1,0
+ORD-156874,CUST-04841,2026-12-17,239.76,3,0.0,Sports & Outdoors,Credit Card,"Chicago, US",Paid Social,2025-11-16,1,4.02,1,0
+ORD-156948,CUST-04850,2026-12-17,112.4,3,5.0,Sports & Outdoors,UPI / Digital Wallet,"New York, US",Paid Social,2026-07-18,2,3.57,1,0
+ORD-157051,CUST-04862,2026-12-17,109.15,2,0.0,Home & Kitchen,UPI / Digital Wallet,"Toronto, CA",Organic Search,2025-08-22,1,5.0,0,0
+ORD-157570,CUST-04919,2026-12-17,149.03,3,0.0,Electronics,Buy Now Pay Later,"Chicago, US",Organic Search,2026-10-02,2,3.74,0,0
+ORD-157945,CUST-04944,2026-12-17,73.85,1,0.0,Home & Kitchen,Credit Card,"Austin, US",Affiliate,2025-12-11,1,5.0,1,0
+ORD-158578,CUST-05008,2026-12-17,668.06,1,0.0,Electronics,Credit Card,"Sydney, AU",Organic Search,2026-01-20,0,4.58,1,0
+ORD-159290,CUST-05063,2026-12-17,85.71,4,10.0,Beauty & Wellness,Credit Card,"Toronto, CA",Organic Search,2025-02-08,0,4.74,1,0
+ORD-159312,CUST-05066,2026-12-17,27.58,2,0.0,Books & Media,Debit Card,"Chicago, US",Direct,2025-11-04,1,3.65,1,0
+ORD-159364,CUST-05072,2026-12-17,43.97,1,20.0,Apparel,Buy Now Pay Later,"Berlin, DE",Organic Search,2025-10-19,1,3.92,0,0
+ORD-159430,CUST-05080,2026-12-17,195.43,2,0.0,Home & Kitchen,Credit Card,"Manchester, UK",Organic Search,2025-03-23,0,4.76,1,0
+ORD-159725,CUST-05105,2026-12-17,43.88,4,20.0,Books & Media,Debit Card,"San Francisco, US",Paid Social,2025-09-03,1,3.99,0,0
+ORD-159772,CUST-05108,2026-12-17,154.39,4,0.0,Apparel,Debit Card,"Austin, US",Paid Social,2024-12-11,0,3.38,1,0
+ORD-161048,CUST-05219,2026-12-17,96.2,2,0.0,Apparel,Debit Card,"Berlin, DE",Organic Search,2024-12-28,0,3.84,1,0
+ORD-161206,CUST-05232,2026-12-17,455.2,2,5.0,Electronics,Credit Card,"Toronto, CA",Email Campaign,2024-07-09,0,4.25,0,0
+ORD-161999,CUST-05297,2026-12-17,31.45,3,15.0,Apparel,Credit Card,"New York, US",Organic Search,2025-06-03,2,4.98,1,0
+ORD-162252,CUST-05319,2026-12-17,93.95,4,10.0,Apparel,Credit Card,"Seattle, US",Email Campaign,2025-11-25,1,3.84,0,0
+ORD-164560,CUST-05526,2026-12-17,84.5,3,0.0,Subscription Box,PayPal,"San Francisco, US",Organic Search,2024-08-16,1,3.37,1,0
+ORD-164701,CUST-05543,2026-12-17,186.77,2,0.0,Home & Kitchen,PayPal,"Seattle, US",Email Campaign,2024-10-18,2,4.1,1,0
+ORD-165995,CUST-05655,2026-12-17,61.26,1,20.0,Home & Kitchen,Credit Card,"London, UK",Email Campaign,2025-09-12,0,5.0,1,0
+ORD-166472,CUST-05688,2026-12-17,47.51,1,5.0,Beauty & Wellness,PayPal,"Seattle, US",Referral,2024-10-14,1,4.73,1,0
+ORD-166563,CUST-05695,2026-12-17,102.34,4,10.0,Beauty & Wellness,UPI / Digital Wallet,"Sydney, AU",Paid Social,2024-12-06,0,4.78,1,0
+ORD-167059,CUST-05740,2026-12-17,38.97,2,10.0,Books & Media,PayPal,"Austin, US",Direct,2025-10-06,0,3.82,0,0
+ORD-167119,CUST-05750,2026-12-17,29.49,2,20.0,Books & Media,Credit Card,"Bengaluru, IN",Affiliate,2025-10-02,0,3.54,1,0
+ORD-168612,CUST-05869,2026-12-17,244.71,3,0.0,Home & Kitchen,UPI / Digital Wallet,"Chicago, US",Organic Search,2025-03-22,0,5.0,0,0
+ORD-168921,CUST-05896,2026-12-17,101.51,3,0.0,Beauty & Wellness,Debit Card,"Chicago, US",Affiliate,2024-11-18,0,4.32,1,0
+ORD-168946,CUST-05897,2026-12-17,82.74,2,0.0,Beauty & Wellness,Debit Card,"Berlin, DE",Referral,2025-09-20,0,3.43,1,0
+ORD-169438,CUST-05941,2026-12-17,33.76,1,0.0,Beauty & Wellness,Credit Card,"Berlin, DE",Email Campaign,2025-06-22,1,3.83,1,0
+ORD-169989,CUST-05985,2026-12-17,78.85,4,15.0,Apparel,Debit Card,"Bengaluru, IN",Organic Search,2025-10-16,0,2.43,1,0
+ORD-170122,CUST-05992,2026-12-17,105.16,1,20.0,Home & Kitchen,Debit Card,"Chicago, US",Paid Social,2025-01-06,1,2.82,1,0
+ORD-170201,CUST-05997,2026-12-17,349.21,4,0.0,Electronics,PayPal,"Toronto, CA",Organic Search,2024-11-16,2,5.0,1,0
+ORD-102242,CUST-00188,2026-12-18,229.78,2,15.0,Electronics,Debit Card,"Sydney, AU",Paid Social,2025-05-24,0,4.51,1,0
+ORD-102569,CUST-00218,2026-12-18,58.98,3,25.0,Apparel,PayPal,"London, UK",Referral,2025-01-23,0,1.76,0,0
+ORD-103355,CUST-00284,2026-12-18,661.22,1,25.0,Electronics,Credit Card,"Bengaluru, IN",Paid Social,2025-12-29,0,4.06,1,0
+ORD-103379,CUST-00289,2026-12-18,50.13,1,0.0,Apparel,PayPal,"Chicago, US",Organic Search,2026-01-02,0,3.15,1,0
+ORD-103592,CUST-00308,2026-12-18,80.44,2,0.0,Sports & Outdoors,Buy Now Pay Later,"San Francisco, US",Referral,2026-06-04,1,3.28,1,1
+ORD-105026,CUST-00456,2026-12-18,618.09,2,5.0,Electronics,UPI / Digital Wallet,"Vancouver, CA",Paid Social,2025-12-07,0,3.85,1,0
+ORD-106161,CUST-00540,2026-12-18,232.49,5,10.0,Home & Kitchen,Credit Card,"Mumbai, IN",Organic Search,2024-11-12,0,4.5,0,0
+ORD-106323,CUST-00554,2026-12-18,28.44,1,0.0,Beauty & Wellness,Credit Card,"Sydney, AU",Organic Search,2026-10-01,1,3.44,1,1
+ORD-107258,CUST-00621,2026-12-18,390.65,3,0.0,Electronics,PayPal,"Manchester, UK",Referral,2024-08-17,1,4.38,1,0
+ORD-107714,CUST-00661,2026-12-18,38.12,1,25.0,Beauty & Wellness,UPI / Digital Wallet,"Berlin, DE",Affiliate,2025-03-25,0,3.9,0,0
+ORD-107959,CUST-00677,2026-12-18,313.66,1,5.0,Electronics,Credit Card,"Singapore, SG",Organic Search,2025-01-31,0,4.16,1,0
+ORD-108276,CUST-00706,2026-12-18,239.86,2,10.0,Sports & Outdoors,Credit Card,"San Francisco, US",Organic Search,2024-11-18,0,4.16,1,0
+ORD-108482,CUST-00719,2026-12-18,216.53,2,25.0,Home & Kitchen,PayPal,"San Francisco, US",Paid Social,2025-02-28,0,4.64,1,0
+ORD-109823,CUST-00828,2026-12-18,48.45,2,0.0,Books & Media,Credit Card,"New York, US",Direct,2025-03-16,1,2.74,1,0
+ORD-110404,CUST-00879,2026-12-18,510.35,3,0.0,Electronics,UPI / Digital Wallet,"Vancouver, CA",Referral,2025-04-19,1,4.74,1,0
+ORD-110511,CUST-00891,2026-12-18,38.94,1,10.0,Books & Media,Credit Card,"Berlin, DE",Email Campaign,2025-07-16,2,3.7,1,0
+ORD-111275,CUST-00955,2026-12-18,120.29,2,5.0,Apparel,Credit Card,"San Francisco, US",Paid Social,2024-10-30,1,2.7,1,0
+ORD-111322,CUST-00956,2026-12-18,151.51,5,15.0,Beauty & Wellness,Debit Card,"Singapore, SG",Organic Search,2024-11-17,0,4.47,1,0
+ORD-112241,CUST-01042,2026-12-18,73.22,3,15.0,Apparel,Debit Card,"Sydney, AU",Organic Search,2026-09-19,0,2.47,0,0
+ORD-113471,CUST-01138,2026-12-18,164.51,1,0.0,Sports & Outdoors,Credit Card,"Toronto, CA",Organic Search,2025-09-29,0,4.96,1,0
+ORD-114154,CUST-01191,2026-12-18,212.92,4,0.0,Apparel,Credit Card,"Sydney, AU",Email Campaign,2024-09-05,0,3.92,1,0
+ORD-115320,CUST-01298,2026-12-18,58.14,3,10.0,Books & Media,UPI / Digital Wallet,"Seattle, US",Email Campaign,2024-10-20,1,3.98,1,0
+ORD-115464,CUST-01308,2026-12-18,74.78,4,5.0,Beauty & Wellness,Debit Card,"Berlin, DE",Referral,2025-06-22,0,4.14,0,0
+ORD-115794,CUST-01333,2026-12-18,73.71,2,10.0,Subscription Box,UPI / Digital Wallet,"Vancouver, CA",Organic Search,2025-08-30,0,3.91,1,0
+ORD-115818,CUST-01335,2026-12-18,47.33,3,5.0,Beauty & Wellness,Credit Card,"Sydney, AU",Email Campaign,2025-03-05,1,3.94,1,0
+ORD-116243,CUST-01364,2026-12-18,110.42,2,5.0,Electronics,Debit Card,"Mumbai, IN",Referral,2025-09-26,0,3.74,0,0
+ORD-116477,CUST-01385,2026-12-18,60.71,2,0.0,Beauty & Wellness,Credit Card,"Toronto, CA",Referral,2025-04-06,1,3.77,1,0
+ORD-120348,CUST-01730,2026-12-18,38.97,1,0.0,Apparel,UPI / Digital Wallet,"Bengaluru, IN",Email Campaign,2026-04-14,2,2.95,1,1
+ORD-120686,CUST-01761,2026-12-18,466.79,2,10.0,Electronics,PayPal,"Mumbai, IN",Email Campaign,2024-08-14,0,3.79,0,0
+ORD-120935,CUST-01774,2026-12-18,97.57,1,0.0,Home & Kitchen,Credit Card,"Berlin, DE",Referral,2025-04-12,0,4.04,0,0
+ORD-121575,CUST-01833,2026-12-18,64.11,1,0.0,Books & Media,PayPal,"Toronto, CA",Organic Search,2025-05-14,0,5.0,1,0
+ORD-121847,CUST-01851,2026-12-18,62.2,2,0.0,Beauty & Wellness,Debit Card,"Toronto, CA",Direct,2024-10-10,2,4.65,1,0
+ORD-122063,CUST-01871,2026-12-18,80.22,2,0.0,Apparel,Debit Card,"Sydney, AU",Paid Social,2024-10-09,1,4.99,1,0
+ORD-122287,CUST-01886,2026-12-18,360.84,2,20.0,Electronics,Debit Card,"London, UK",Paid Social,2024-09-29,1,3.13,1,0
+ORD-123617,CUST-02007,2026-12-18,443.42,2,0.0,Electronics,UPI / Digital Wallet,"London, UK",Paid Social,2025-10-15,0,3.9,1,0
+ORD-124480,CUST-02072,2026-12-18,108.66,2,0.0,Sports & Outdoors,Credit Card,"San Francisco, US",Direct,2025-08-04,1,4.42,1,0
+ORD-124594,CUST-02079,2026-12-18,77.38,5,0.0,Subscription Box,UPI / Digital Wallet,"London, UK",Organic Search,2025-05-10,0,4.81,1,0
+ORD-125207,CUST-02131,2026-12-18,306.1,2,5.0,Sports & Outdoors,Debit Card,"Austin, US",Organic Search,2025-01-30,0,4.75,1,0
+ORD-125624,CUST-02171,2026-12-18,54.59,2,0.0,Apparel,Credit Card,"London, UK",Paid Social,2025-10-16,0,2.58,1,0
+ORD-126718,CUST-02262,2026-12-18,168.8,1,0.0,Home & Kitchen,Credit Card,"Mumbai, IN",Paid Social,2024-08-25,0,3.63,1,0
+ORD-128461,CUST-02379,2026-12-18,58.41,1,10.0,Beauty & Wellness,Debit Card,"Manchester, UK",Direct,2024-08-01,1,4.54,1,0
+ORD-128905,CUST-02412,2026-12-18,165.12,2,15.0,Sports & Outdoors,PayPal,"Sydney, AU",Paid Social,2025-06-08,0,4.73,1,0
+ORD-129066,CUST-02423,2026-12-18,31.99,2,15.0,Books & Media,Credit Card,"Manchester, UK",Organic Search,2024-06-30,0,3.83,1,0
+ORD-129459,CUST-02461,2026-12-18,175.04,4,0.0,Beauty & Wellness,Debit Card,"Manchester, UK",Organic Search,2025-03-03,0,4.09,1,0
+ORD-129765,CUST-02487,2026-12-18,80.4,3,0.0,Home & Kitchen,Debit Card,"Bengaluru, IN",Paid Social,2025-11-21,2,3.34,1,1
+ORD-130032,CUST-02508,2026-12-18,46.96,1,0.0,Apparel,Credit Card,"Sydney, AU",Paid Social,2025-06-23,0,4.19,1,0
+ORD-130282,CUST-02527,2026-12-18,111.6,1,0.0,Apparel,Credit Card,"San Francisco, US",Email Campaign,2025-12-14,1,4.3,0,0
+ORD-130446,CUST-02544,2026-12-18,44.59,2,20.0,Subscription Box,UPI / Digital Wallet,"Seattle, US",Affiliate,2024-12-07,0,3.8,1,0
+ORD-130652,CUST-02556,2026-12-18,154.88,1,10.0,Sports & Outdoors,Credit Card,"London, UK",Paid Social,2025-02-16,1,4.39,1,0
+ORD-130785,CUST-02568,2026-12-18,59.86,2,15.0,Apparel,Credit Card,"Bengaluru, IN",Referral,2024-07-07,0,4.52,1,0
+ORD-130988,CUST-02583,2026-12-18,58.53,2,20.0,Subscription Box,Debit Card,"Mumbai, IN",Referral,2025-09-25,0,4.67,1,0
+ORD-131909,CUST-02658,2026-12-18,31.94,1,10.0,Subscription Box,Credit Card,"Seattle, US",Direct,2026-03-30,0,3.43,1,0
+ORD-132152,CUST-02685,2026-12-18,60.37,1,10.0,Home & Kitchen,Debit Card,"London, UK",Organic Search,2025-09-02,0,4.84,0,0
+ORD-132923,CUST-02741,2026-12-18,56.78,1,0.0,Subscription Box,Credit Card,"New York, US",Paid Social,2025-08-04,1,4.39,1,0
+ORD-133307,CUST-02782,2026-12-18,1359.5,3,0.0,Electronics,UPI / Digital Wallet,"Sydney, AU",Direct,2026-01-28,0,4.49,1,0
+ORD-134860,CUST-02919,2026-12-18,298.54,3,10.0,Electronics,Credit Card,"Seattle, US",Direct,2025-06-23,1,4.66,1,0
+ORD-136455,CUST-03060,2026-12-18,80.57,2,0.0,Books & Media,Credit Card,"Sydney, AU",Organic Search,2024-11-09,1,3.54,1,0
+ORD-136834,CUST-03094,2026-12-18,63.24,2,20.0,Apparel,UPI / Digital Wallet,"Chicago, US",Organic Search,2024-12-28,0,2.89,1,0
+ORD-136895,CUST-03105,2026-12-18,77.64,4,20.0,Beauty & Wellness,Credit Card,"New York, US",Organic Search,2025-11-22,1,2.58,0,0
+ORD-137322,CUST-03136,2026-12-18,166.59,3,5.0,Beauty & Wellness,Buy Now Pay Later,"Mumbai, IN",Direct,2024-11-12,0,4.83,1,0
+ORD-137627,CUST-03170,2026-12-18,42.61,1,10.0,Apparel,Credit Card,"London, UK",Organic Search,2024-08-01,1,3.55,1,0
+ORD-137920,CUST-03203,2026-12-18,39.87,1,0.0,Books & Media,Credit Card,"Seattle, US",Referral,2025-05-18,1,5.0,1,0
+ORD-138425,CUST-03254,2026-12-18,75.53,2,0.0,Apparel,PayPal,"Austin, US",Direct,2025-11-13,0,4.31,1,0
+ORD-138445,CUST-03255,2026-12-18,61.8,3,0.0,Books & Media,Credit Card,"Chicago, US",Paid Social,2025-03-16,3,4.65,1,0
+ORD-139520,CUST-03344,2026-12-18,70.19,1,0.0,Beauty & Wellness,Credit Card,"New York, US",Paid Social,2025-05-17,1,3.34,0,0
+ORD-139809,CUST-03377,2026-12-18,66.03,2,0.0,Apparel,Credit Card,"Singapore, SG",Paid Social,2025-08-06,0,4.34,1,0
+ORD-139868,CUST-03384,2026-12-18,58.8,2,5.0,Books & Media,Buy Now Pay Later,"Manchester, UK",Referral,2025-01-14,1,4.34,1,0
+ORD-140663,CUST-03449,2026-12-18,40.41,1,0.0,Subscription Box,PayPal,"Toronto, CA",Referral,2026-04-28,0,3.2,0,0
+ORD-141956,CUST-03565,2026-12-18,149.39,2,15.0,Electronics,Debit Card,"Singapore, SG",Affiliate,2025-12-09,0,3.86,1,0
+ORD-142241,CUST-03583,2026-12-18,77.26,3,10.0,Subscription Box,Buy Now Pay Later,"Mumbai, IN",Affiliate,2025-01-19,1,5.0,0,0
+ORD-142317,CUST-03588,2026-12-18,52.68,1,10.0,Home & Kitchen,Buy Now Pay Later,"Bengaluru, IN",Email Campaign,2025-01-11,0,3.01,1,0
+ORD-142869,CUST-03631,2026-12-18,41.57,3,20.0,Books & Media,UPI / Digital Wallet,"San Francisco, US",Affiliate,2024-07-04,0,3.11,1,0
+ORD-143582,CUST-03692,2026-12-18,115.69,2,15.0,Sports & Outdoors,Buy Now Pay Later,"Toronto, CA",Direct,2026-07-17,3,3.98,1,0
+ORD-144652,CUST-03787,2026-12-18,97.45,3,0.0,Books & Media,Credit Card,"Sydney, AU",Organic Search,2025-11-19,0,4.2,0,1
+ORD-145365,CUST-03834,2026-12-18,42.67,2,20.0,Apparel,UPI / Digital Wallet,"Austin, US",Paid Social,2025-04-24,1,4.66,0,0
+ORD-145450,CUST-03848,2026-12-18,49.95,2,5.0,Apparel,Debit Card,"Seattle, US",Organic Search,2026-03-10,0,3.43,1,0
+ORD-145989,CUST-03899,2026-12-18,113.32,3,5.0,Beauty & Wellness,UPI / Digital Wallet,"Toronto, CA",Direct,2025-07-05,0,4.62,0,0
+ORD-146182,CUST-03914,2026-12-18,714.04,3,0.0,Electronics,Debit Card,"Austin, US",Paid Social,2024-07-31,1,3.85,1,0
+ORD-146579,CUST-03953,2026-12-18,249.97,2,0.0,Sports & Outdoors,PayPal,"Toronto, CA",Direct,2026-08-18,0,3.53,0,0
+ORD-147538,CUST-04028,2026-12-18,29.8,1,0.0,Beauty & Wellness,Credit Card,"San Francisco, US",Paid Social,2026-05-12,1,3.03,1,0
+ORD-147590,CUST-04031,2026-12-18,52.34,3,20.0,Beauty & Wellness,Credit Card,"Berlin, DE",Paid Social,2025-06-17,0,4.72,1,0
+ORD-148900,CUST-04160,2026-12-18,502.23,3,0.0,Electronics,PayPal,"Bengaluru, IN",Email Campaign,2025-01-11,0,4.91,1,0
+ORD-149258,CUST-04185,2026-12-18,90.7,2,0.0,Home & Kitchen,Debit Card,"Manchester, UK",Email Campaign,2025-12-21,0,4.31,1,0
+ORD-150432,CUST-04280,2026-12-18,82.97,2,20.0,Home & Kitchen,Credit Card,"Manchester, UK",Paid Social,2025-12-28,2,2.4,0,0
+ORD-152065,CUST-04430,2026-12-18,73.95,2,0.0,Books & Media,PayPal,"San Francisco, US",Paid Social,2025-02-22,0,5.0,1,0
+ORD-152181,CUST-04446,2026-12-18,165.43,3,10.0,Apparel,UPI / Digital Wallet,"London, UK",Organic Search,2025-05-25,0,4.38,1,0
+ORD-153550,CUST-04536,2026-12-18,44.5,1,5.0,Subscription Box,UPI / Digital Wallet,"London, UK",Organic Search,2024-07-22,0,5.0,0,0
+ORD-154316,CUST-04609,2026-12-18,29.74,2,0.0,Books & Media,UPI / Digital Wallet,"Sydney, AU",Paid Social,2026-03-23,0,3.12,0,0
+ORD-154511,CUST-04625,2026-12-18,107.63,1,0.0,Sports & Outdoors,Credit Card,"Manchester, UK",Referral,2025-06-20,0,4.85,1,0
+ORD-155040,CUST-04680,2026-12-18,76.65,1,10.0,Beauty & Wellness,Debit Card,"Berlin, DE",Organic Search,2025-05-16,0,4.51,1,0
+ORD-155736,CUST-04733,2026-12-18,116.94,1,0.0,Apparel,UPI / Digital Wallet,"Chicago, US",Organic Search,2025-01-08,0,4.37,1,0
+ORD-157838,CUST-04935,2026-12-18,97.12,1,0.0,Apparel,Credit Card,"London, UK",Paid Social,2025-08-04,0,4.72,1,0
+ORD-158612,CUST-05010,2026-12-18,67.72,1,10.0,Books & Media,Debit Card,"Vancouver, CA",Email Campaign,2025-12-05,1,4.45,1,0
+ORD-159024,CUST-05039,2026-12-18,84.21,1,5.0,Home & Kitchen,PayPal,"Vancouver, CA",Direct,2025-04-15,0,4.67,1,0
+ORD-159481,CUST-05084,2026-12-18,47.45,3,5.0,Books & Media,Buy Now Pay Later,"New York, US",Organic Search,2025-10-20,0,4.23,1,1
+ORD-160044,CUST-05127,2026-12-18,107.53,1,0.0,Home & Kitchen,Debit Card,"Chicago, US",Email Campaign,2025-12-31,0,2.39,0,1
+ORD-160162,CUST-05136,2026-12-18,140.29,3,0.0,Home & Kitchen,UPI / Digital Wallet,"Mumbai, IN",Organic Search,2025-08-10,0,4.03,1,0
+ORD-161009,CUST-05217,2026-12-18,376.32,1,0.0,Sports & Outdoors,Credit Card,"San Francisco, US",Referral,2025-07-13,1,4.16,0,0
+ORD-162072,CUST-05304,2026-12-18,64.74,1,0.0,Home & Kitchen,Debit Card,"Berlin, DE",Email Campaign,2026-03-18,2,2.82,1,0
+ORD-162646,CUST-05351,2026-12-18,92.57,3,5.0,Books & Media,Debit Card,"Chicago, US",Organic Search,2024-07-12,0,3.87,1,0
+ORD-162736,CUST-05358,2026-12-18,35.86,1,0.0,Subscription Box,Debit Card,"Singapore, SG",Paid Social,2025-08-08,0,3.99,0,0
+ORD-162806,CUST-05362,2026-12-18,115.83,2,0.0,Apparel,Credit Card,"Sydney, AU",Direct,2025-09-24,0,4.86,1,0
+ORD-163001,CUST-05383,2026-12-18,55.09,2,25.0,Subscription Box,Buy Now Pay Later,"Bengaluru, IN",Organic Search,2025-05-01,0,4.34,1,0
+ORD-163684,CUST-05452,2026-12-18,111.57,1,0.0,Home & Kitchen,Debit Card,"Toronto, CA",Paid Social,2025-12-13,0,4.09,1,1
+ORD-164003,CUST-05478,2026-12-18,60.37,1,0.0,Home & Kitchen,Debit Card,"Austin, US",Email Campaign,2024-07-25,1,3.63,0,0
+ORD-164790,CUST-05549,2026-12-18,94.5,2,5.0,Home & Kitchen,Credit Card,"Singapore, SG",Direct,2025-02-22,0,3.84,1,1
+ORD-164823,CUST-05551,2026-12-18,342.5,1,15.0,Electronics,PayPal,"Chicago, US",Referral,2024-11-23,0,2.91,1,0
+ORD-165514,CUST-05612,2026-12-18,98.69,2,0.0,Apparel,Credit Card,"Toronto, CA",Organic Search,2025-03-23,0,4.18,0,0
+ORD-165531,CUST-05613,2026-12-18,121.1,3,0.0,Apparel,UPI / Digital Wallet,"London, UK",Paid Social,2025-11-13,0,3.87,1,0
+ORD-165716,CUST-05626,2026-12-18,49.71,3,0.0,Beauty & Wellness,Debit Card,"London, UK",Paid Social,2025-08-20,1,4.34,1,1
+ORD-165759,CUST-05631,2026-12-18,165.34,3,0.0,Electronics,Credit Card,"Berlin, DE",Paid Social,2025-03-09,2,3.17,1,0
+ORD-166225,CUST-05668,2026-12-18,119.47,1,10.0,Apparel,Debit Card,"Vancouver, CA",Referral,2025-09-14,1,4.35,1,0
+ORD-166362,CUST-05681,2026-12-18,49.56,2,20.0,Books & Media,Debit Card,"San Francisco, US",Organic Search,2025-04-06,0,3.5,1,0
+ORD-166411,CUST-05685,2026-12-18,63.39,2,0.0,Beauty & Wellness,Buy Now Pay Later,"Mumbai, IN",Organic Search,2025-03-30,0,4.15,1,0
+ORD-167250,CUST-05761,2026-12-18,61.6,2,15.0,Books & Media,Credit Card,"Vancouver, CA",Paid Social,2025-06-10,1,5.0,1,0
+ORD-167413,CUST-05778,2026-12-18,213.67,3,10.0,Sports & Outdoors,Debit Card,"New York, US",Organic Search,2025-04-04,2,4.09,1,0
+ORD-168028,CUST-05825,2026-12-18,157.43,3,5.0,Apparel,Credit Card,"Sydney, AU",Organic Search,2024-10-11,0,4.94,0,0
+ORD-168451,CUST-05853,2026-12-18,89.7,4,20.0,Subscription Box,Credit Card,"Singapore, SG",Affiliate,2024-08-27,0,4.64,1,0
+ORD-169111,CUST-05911,2026-12-18,214.58,2,5.0,Sports & Outdoors,Credit Card,"Mumbai, IN",Direct,2025-12-07,0,4.43,1,0
+ORD-169338,CUST-05934,2026-12-18,65.37,2,0.0,Beauty & Wellness,Credit Card,"Bengaluru, IN",Organic Search,2025-11-07,1,2.17,0,0
+ORD-169527,CUST-05944,2026-12-18,48.06,2,5.0,Apparel,Credit Card,"Seattle, US",Organic Search,2025-03-14,1,4.2,1,0
+ORD-169743,CUST-05962,2026-12-18,61.64,1,25.0,Home & Kitchen,Credit Card,"Sydney, AU",Direct,2025-04-14,0,5.0,1,0
+ORD-100335,CUST-00031,2026-12-19,573.21,1,5.0,Electronics,Buy Now Pay Later,"New York, US",Organic Search,2025-04-13,0,4.12,1,0
+ORD-102262,CUST-00190,2026-12-19,168.87,2,10.0,Home & Kitchen,Buy Now Pay Later,"Toronto, CA",Direct,2025-03-28,2,4.36,1,0
+ORD-102474,CUST-00203,2026-12-19,81.02,3,20.0,Subscription Box,Buy Now Pay Later,"Manchester, UK",Email Campaign,2024-09-29,0,4.42,1,0
+ORD-102908,CUST-00244,2026-12-19,22.3,2,10.0,Books & Media,Credit Card,"Mumbai, IN",Paid Social,2025-11-25,0,2.38,0,0
+ORD-103228,CUST-00277,2026-12-19,20.86,2,0.0,Beauty & Wellness,Credit Card,"Bengaluru, IN",Organic Search,2024-12-14,4,3.28,0,0
+ORD-103336,CUST-00283,2026-12-19,1150.94,4,15.0,Electronics,Credit Card,"Vancouver, CA",Paid Social,2025-06-09,0,5.0,1,0
+ORD-103560,CUST-00304,2026-12-19,268.26,1,0.0,Sports & Outdoors,UPI / Digital Wallet,"Chicago, US",Email Campaign,2024-10-13,0,4.32,1,0
+ORD-104525,CUST-00403,2026-12-19,41.64,2,0.0,Books & Media,UPI / Digital Wallet,"New York, US",Email Campaign,2024-06-25,0,3.93,1,0
+ORD-104737,CUST-00425,2026-12-19,120.66,3,0.0,Apparel,PayPal,"London, UK",Referral,2025-07-02,0,4.82,1,0
+ORD-105433,CUST-00483,2026-12-19,98.85,4,20.0,Apparel,Credit Card,"Sydney, AU",Organic Search,2025-07-14,1,3.3,1,0
+ORD-105938,CUST-00524,2026-12-19,45.04,1,15.0,Apparel,PayPal,"Austin, US",Paid Social,2025-05-01,0,3.19,1,0
+ORD-106178,CUST-00544,2026-12-19,243.62,3,0.0,Electronics,Debit Card,"Austin, US",Organic Search,2026-07-29,0,2.7,0,0
+ORD-106688,CUST-00582,2026-12-19,103.09,2,25.0,Electronics,Credit Card,"Manchester, UK",Affiliate,2024-07-27,0,4.46,0,0
+ORD-106930,CUST-00600,2026-12-19,56.09,3,10.0,Beauty & Wellness,Buy Now Pay Later,"Singapore, SG",Email Campaign,2025-12-03,0,5.0,0,0
+ORD-106962,CUST-00602,2026-12-19,37.11,1,0.0,Books & Media,Buy Now Pay Later,"London, UK",Paid Social,2025-08-09,1,3.79,1,0
+ORD-107369,CUST-00635,2026-12-19,114.11,2,0.0,Electronics,Debit Card,"San Francisco, US",Direct,2024-12-11,0,4.26,1,0
+ORD-107507,CUST-00648,2026-12-19,598.76,2,0.0,Electronics,Credit Card,"San Francisco, US",Organic Search,2025-12-31,1,4.16,0,0
+ORD-107606,CUST-00653,2026-12-19,112.37,1,10.0,Apparel,PayPal,"Berlin, DE",Affiliate,2024-08-29,0,4.8,1,0
+ORD-107681,CUST-00660,2026-12-19,165.76,2,10.0,Sports & Outdoors,PayPal,"Sydney, AU",Direct,2025-05-21,0,5.0,0,0
+ORD-107914,CUST-00674,2026-12-19,124.35,3,0.0,Beauty & Wellness,Buy Now Pay Later,"Singapore, SG",Referral,2025-09-27,0,5.0,1,0
+ORD-108048,CUST-00686,2026-12-19,237.15,2,15.0,Electronics,UPI / Digital Wallet,"Seattle, US",Referral,2025-12-05,0,4.5,1,0
+ORD-109051,CUST-00759,2026-12-19,61.77,3,0.0,Apparel,Credit Card,"Sydney, AU",Paid Social,2025-09-09,0,4.75,1,0
+ORD-109099,CUST-00765,2026-12-19,67.67,2,0.0,Beauty & Wellness,Debit Card,"Manchester, UK",Referral,2024-10-01,0,4.75,1,0
+ORD-109132,CUST-00766,2026-12-19,189.56,1,5.0,Home & Kitchen,UPI / Digital Wallet,"Austin, US",Organic Search,2025-07-25,0,4.05,1,0
+ORD-109558,CUST-00805,2026-12-19,49.05,1,10.0,Apparel,Credit Card,"Singapore, SG",Organic Search,2025-10-01,2,4.47,0,0
+ORD-110368,CUST-00877,2026-12-19,80.06,1,0.0,Home & Kitchen,PayPal,"Toronto, CA",Paid Social,2024-08-16,2,3.85,1,0
+ORD-110594,CUST-00901,2026-12-19,38.77,1,15.0,Sports & Outdoors,UPI / Digital Wallet,"Chicago, US",Organic Search,2025-12-28,2,4.65,1,0
+ORD-110609,CUST-00903,2026-12-19,194.44,2,5.0,Home & Kitchen,Credit Card,"Mumbai, IN",Email Campaign,2026-04-11,1,3.34,1,0
+ORD-111011,CUST-00931,2026-12-19,49.4,2,5.0,Beauty & Wellness,Debit Card,"Seattle, US",Organic Search,2024-08-15,0,4.08,0,0
+ORD-111699,CUST-00988,2026-12-19,193.76,2,5.0,Home & Kitchen,UPI / Digital Wallet,"Berlin, DE",Paid Social,2025-02-28,0,4.35,1,0
+ORD-111709,CUST-00990,2026-12-19,261.12,2,0.0,Electronics,PayPal,"Bengaluru, IN",Email Campaign,2026-05-28,2,2.43,1,0
+ORD-111751,CUST-00992,2026-12-19,72.14,1,5.0,Apparel,PayPal,"Manchester, UK",Referral,2025-02-12,0,3.7,1,0
+ORD-111899,CUST-01006,2026-12-19,257.16,2,5.0,Electronics,Credit Card,"Vancouver, CA",Organic Search,2025-01-02,1,3.4,0,1
+ORD-111926,CUST-01007,2026-12-19,192.74,1,15.0,Home & Kitchen,PayPal,"Berlin, DE",Organic Search,2025-10-19,0,3.7,0,0
+ORD-111986,CUST-01018,2026-12-19,69.35,2,0.0,Home & Kitchen,Debit Card,"Austin, US",Referral,2025-06-02,1,4.73,0,0
+ORD-112427,CUST-01062,2026-12-19,82.14,3,25.0,Home & Kitchen,Buy Now Pay Later,"Sydney, AU",Referral,2025-11-12,0,4.19,1,0
+ORD-112828,CUST-01093,2026-12-19,353.65,4,0.0,Apparel,Debit Card,"Berlin, DE",Paid Social,2025-06-10,0,4.22,1,0
+ORD-114337,CUST-01207,2026-12-19,59.22,3,5.0,Apparel,Credit Card,"Seattle, US",Organic Search,2024-12-27,1,4.93,1,1
+ORD-114722,CUST-01239,2026-12-19,27.96,2,0.0,Beauty & Wellness,Debit Card,"Berlin, DE",Paid Social,2025-06-27,0,2.46,1,1
+ORD-116606,CUST-01400,2026-12-19,253.63,4,10.0,Sports & Outdoors,Credit Card,"Manchester, UK",Direct,2025-02-17,1,5.0,1,0
+ORD-118519,CUST-01571,2026-12-19,103.59,3,25.0,Home & Kitchen,PayPal,"Mumbai, IN",Affiliate,2025-03-02,1,3.25,1,0
+ORD-119119,CUST-01624,2026-12-19,78.11,2,15.0,Home & Kitchen,Buy Now Pay Later,"Austin, US",Paid Social,2025-09-18,0,4.49,1,0
+ORD-119431,CUST-01646,2026-12-19,159.43,2,0.0,Home & Kitchen,Credit Card,"New York, US",Organic Search,2024-08-08,0,4.71,1,0
+ORD-119560,CUST-01655,2026-12-19,124.98,3,0.0,Home & Kitchen,Credit Card,"Bengaluru, IN",Organic Search,2024-08-22,1,3.73,1,0
+ORD-120578,CUST-01752,2026-12-19,147.26,3,10.0,Apparel,UPI / Digital Wallet,"Mumbai, IN",Direct,2026-08-25,3,3.8,0,0
+ORD-121021,CUST-01781,2026-12-19,208.57,2,25.0,Electronics,Credit Card,"London, UK",Paid Social,2025-01-22,2,4.67,1,0
+ORD-121068,CUST-01785,2026-12-19,62.44,1,10.0,Subscription Box,Debit Card,"Toronto, CA",Paid Social,2025-06-21,0,4.3,1,0
+ORD-121179,CUST-01797,2026-12-19,141.06,4,0.0,Apparel,Credit Card,"Seattle, US",Direct,2024-08-19,0,4.95,1,0
+ORD-121596,CUST-01834,2026-12-19,80.56,2,15.0,Beauty & Wellness,UPI / Digital Wallet,"Mumbai, IN",Organic Search,2025-10-24,0,4.78,1,0
+ORD-121905,CUST-01858,2026-12-19,1058.27,2,10.0,Electronics,Buy Now Pay Later,"Seattle, US",Paid Social,2025-11-19,1,4.35,1,0
+ORD-122236,CUST-01883,2026-12-19,57.16,3,0.0,Books & Media,Credit Card,"Sydney, AU",Organic Search,2025-11-06,0,5.0,0,0
+ORD-122767,CUST-01923,2026-12-19,155.34,3,10.0,Sports & Outdoors,PayPal,"Mumbai, IN",Referral,2024-11-02,0,3.9,1,0
+ORD-123080,CUST-01948,2026-12-19,70.97,3,15.0,Subscription Box,PayPal,"San Francisco, US",Referral,2024-08-24,2,4.61,1,0
+ORD-123682,CUST-02009,2026-12-19,244.82,3,25.0,Sports & Outdoors,UPI / Digital Wallet,"Sydney, AU",Referral,2025-10-10,0,4.32,1,0
+ORD-123739,CUST-02017,2026-12-19,61.6,3,10.0,Electronics,Credit Card,"Singapore, SG",Organic Search,2025-10-03,1,2.47,0,0
+ORD-125369,CUST-02144,2026-12-19,40.57,1,20.0,Apparel,Credit Card,"Mumbai, IN",Organic Search,2025-01-31,1,4.07,1,0
+ORD-126591,CUST-02253,2026-12-19,57.49,3,10.0,Sports & Outdoors,Debit Card,"Manchester, UK",Direct,2025-06-22,2,3.0,0,0
+ORD-126745,CUST-02263,2026-12-19,42.39,1,10.0,Apparel,Debit Card,"Bengaluru, IN",Email Campaign,2024-08-23,2,3.97,0,0
+ORD-127087,CUST-02284,2026-12-19,101.47,4,20.0,Subscription Box,Credit Card,"Austin, US",Email Campaign,2025-02-06,1,4.85,1,0
+ORD-127449,CUST-02312,2026-12-19,81.98,1,10.0,Apparel,PayPal,"Seattle, US",Organic Search,2025-11-23,0,4.02,0,0
+ORD-127576,CUST-02319,2026-12-19,77.22,2,5.0,Subscription Box,Credit Card,"New York, US",Organic Search,2025-06-16,0,4.32,0,0
+ORD-128011,CUST-02353,2026-12-19,88.35,1,5.0,Sports & Outdoors,PayPal,"Berlin, DE",Paid Social,2024-11-06,0,4.38,1,0
+ORD-128372,CUST-02377,2026-12-19,176.16,1,10.0,Electronics,Credit Card,"Toronto, CA",Affiliate,2025-11-18,0,3.42,1,0
+ORD-128587,CUST-02392,2026-12-19,75.65,4,0.0,Subscription Box,Credit Card,"Seattle, US",Affiliate,2026-08-10,0,2.42,0,0
+ORD-129368,CUST-02454,2026-12-19,66.03,1,15.0,Apparel,Credit Card,"Manchester, UK",Referral,2025-09-22,0,5.0,1,0
+ORD-130255,CUST-02524,2026-12-19,60.36,2,0.0,Subscription Box,UPI / Digital Wallet,"New York, US",Paid Social,2024-12-27,1,3.6,1,0
+ORD-130880,CUST-02576,2026-12-19,66.35,3,10.0,Books & Media,UPI / Digital Wallet,"Manchester, UK",Organic Search,2025-03-17,0,5.0,1,0
+ORD-131579,CUST-02624,2026-12-19,284.97,2,5.0,Sports & Outdoors,Debit Card,"Berlin, DE",Email Campaign,2025-05-21,0,5.0,1,0
+ORD-131888,CUST-02653,2026-12-19,84.28,4,0.0,Subscription Box,Credit Card,"Chicago, US",Organic Search,2025-08-10,1,2.89,1,0
+ORD-132060,CUST-02672,2026-12-19,170.35,1,5.0,Electronics,Credit Card,"Berlin, DE",Organic Search,2024-09-04,1,4.21,1,0
+ORD-133218,CUST-02773,2026-12-19,29.88,1,15.0,Sports & Outdoors,Credit Card,"Berlin, DE",Direct,2026-08-16,1,2.45,1,0
+ORD-133781,CUST-02814,2026-12-19,51.74,1,0.0,Beauty & Wellness,UPI / Digital Wallet,"Austin, US",Organic Search,2025-03-24,0,4.0,1,0
+ORD-134049,CUST-02836,2026-12-19,87.74,2,0.0,Home & Kitchen,PayPal,"Manchester, UK",Paid Social,2025-05-02,0,3.03,1,0
+ORD-134151,CUST-02849,2026-12-19,20.12,2,10.0,Books & Media,UPI / Digital Wallet,"Bengaluru, IN",Organic Search,2026-01-07,2,2.97,0,0
+ORD-134940,CUST-02923,2026-12-19,136.37,2,15.0,Home & Kitchen,Debit Card,"Sydney, AU",Direct,2024-07-18,0,4.31,1,0
+ORD-135301,CUST-02951,2026-12-19,130.65,2,0.0,Home & Kitchen,PayPal,"Sydney, AU",Email Campaign,2024-11-20,1,3.85,1,0
+ORD-135549,CUST-02980,2026-12-19,49.08,3,0.0,Apparel,Debit Card,"Berlin, DE",Referral,2025-01-17,2,4.56,0,0
+ORD-137030,CUST-03119,2026-12-19,351.5,2,20.0,Electronics,Credit Card,"Chicago, US",Affiliate,2025-04-09,0,5.0,1,0
+ORD-137246,CUST-03132,2026-12-19,179.01,3,10.0,Apparel,Debit Card,"Austin, US",Paid Social,2025-01-26,0,4.16,1,0
+ORD-137340,CUST-03140,2026-12-19,372.76,2,0.0,Electronics,Debit Card,"Manchester, UK",Referral,2026-04-05,0,2.87,1,0
+ORD-139342,CUST-03333,2026-12-19,75.25,2,0.0,Beauty & Wellness,Credit Card,"Sydney, AU",Email Campaign,2024-12-07,0,4.15,1,0
+ORD-140055,CUST-03395,2026-12-19,238.91,3,0.0,Apparel,PayPal,"Manchester, UK",Email Campaign,2025-02-11,0,4.24,1,0
+ORD-140151,CUST-03399,2026-12-19,362.08,3,0.0,Home & Kitchen,PayPal,"London, UK",Referral,2024-07-14,0,4.74,1,0
+ORD-140756,CUST-03457,2026-12-19,185.85,3,0.0,Apparel,Credit Card,"San Francisco, US",Affiliate,2024-09-14,0,4.69,1,0
+ORD-140877,CUST-03471,2026-12-19,47.09,2,5.0,Home & Kitchen,Credit Card,"Austin, US",Direct,2025-06-16,2,4.22,0,0
+ORD-145961,CUST-03896,2026-12-19,88.32,1,0.0,Home & Kitchen,Credit Card,"Austin, US",Affiliate,2024-12-14,0,4.8,0,0
+ORD-146039,CUST-03903,2026-12-19,56.57,2,0.0,Books & Media,Credit Card,"Mumbai, IN",Organic Search,2025-07-22,1,4.51,0,0
+ORD-146944,CUST-03976,2026-12-19,195.96,3,0.0,Beauty & Wellness,Credit Card,"Mumbai, IN",Organic Search,2024-07-16,0,3.94,1,0
+ORD-147609,CUST-04034,2026-12-19,62.66,2,0.0,Sports & Outdoors,Debit Card,"Chicago, US",Email Campaign,2026-01-15,2,3.5,1,0
+ORD-149213,CUST-04183,2026-12-19,54.63,1,0.0,Apparel,Credit Card,"Singapore, SG",Referral,2026-07-21,0,4.46,0,0
+ORD-149402,CUST-04194,2026-12-19,154.16,2,0.0,Home & Kitchen,Credit Card,"Mumbai, IN",Organic Search,2025-10-20,1,3.91,0,0
+ORD-149413,CUST-04195,2026-12-19,130.86,2,10.0,Electronics,Debit Card,"Manchester, UK",Referral,2025-09-12,1,3.44,0,1
+ORD-149737,CUST-04215,2026-12-19,111.82,3,10.0,Books & Media,PayPal,"Manchester, UK",Email Campaign,2026-01-15,0,3.3,1,0
+ORD-149844,CUST-04219,2026-12-19,37.85,2,5.0,Books & Media,Debit Card,"Seattle, US",Affiliate,2025-03-15,1,4.6,0,0
+ORD-150117,CUST-04243,2026-12-19,127.01,2,0.0,Home & Kitchen,UPI / Digital Wallet,"Seattle, US",Organic Search,2025-07-13,0,5.0,0,0
+ORD-150151,CUST-04244,2026-12-19,285.97,1,10.0,Electronics,UPI / Digital Wallet,"Austin, US",Organic Search,2025-08-01,0,5.0,1,0
+ORD-150730,CUST-04315,2026-12-19,140.6,4,0.0,Apparel,Buy Now Pay Later,"Austin, US",Organic Search,2025-05-26,1,5.0,1,0
+ORD-150768,CUST-04320,2026-12-19,95.76,2,0.0,Apparel,Debit Card,"New York, US",Organic Search,2025-11-08,1,4.42,1,0
+ORD-150794,CUST-04322,2026-12-19,99.05,2,15.0,Home & Kitchen,PayPal,"Mumbai, IN",Organic Search,2026-01-08,0,4.39,1,0
+ORD-151784,CUST-04406,2026-12-19,46.55,1,0.0,Apparel,Debit Card,"Mumbai, IN",Organic Search,2025-04-26,0,3.05,1,0
+ORD-154031,CUST-04580,2026-12-19,64.76,3,0.0,Beauty & Wellness,PayPal,"Bengaluru, IN",Paid Social,2026-01-31,1,4.74,1,1
+ORD-155386,CUST-04705,2026-12-19,65.16,1,0.0,Subscription Box,Credit Card,"Singapore, SG",Email Campaign,2024-06-28,0,4.47,1,0
+ORD-155625,CUST-04726,2026-12-19,218.81,1,5.0,Electronics,PayPal,"Toronto, CA",Referral,2024-12-30,2,4.72,1,0
+ORD-156113,CUST-04782,2026-12-19,110.38,3,0.0,Beauty & Wellness,Credit Card,"Bengaluru, IN",Referral,2024-08-06,0,4.41,1,0
+ORD-156148,CUST-04785,2026-12-19,50.03,3,0.0,Subscription Box,Buy Now Pay Later,"San Francisco, US",Referral,2025-05-20,5,3.3,0,0
+ORD-156566,CUST-04815,2026-12-19,187.73,1,15.0,Home & Kitchen,Credit Card,"Vancouver, CA",Paid Social,2025-07-21,2,4.52,1,0
+ORD-157845,CUST-04936,2026-12-19,26.45,1,15.0,Beauty & Wellness,PayPal,"New York, US",Organic Search,2025-09-15,0,3.02,0,0
+ORD-157969,CUST-04946,2026-12-19,122.83,2,10.0,Home & Kitchen,Buy Now Pay Later,"Mumbai, IN",Organic Search,2024-09-03,0,3.39,0,0
+ORD-158009,CUST-04950,2026-12-19,67.48,3,0.0,Subscription Box,Credit Card,"Sydney, AU",Organic Search,2025-12-07,0,4.47,0,0
+ORD-158370,CUST-04987,2026-12-19,150.34,4,10.0,Beauty & Wellness,UPI / Digital Wallet,"Manchester, UK",Organic Search,2024-11-12,1,4.87,1,0
+ORD-158722,CUST-05014,2026-12-19,43.48,1,5.0,Apparel,Debit Card,"San Francisco, US",Paid Social,2024-07-01,0,4.3,1,0
+ORD-159672,CUST-05098,2026-12-19,154.31,1,10.0,Sports & Outdoors,Credit Card,"New York, US",Paid Social,2025-03-02,0,3.77,1,0
+ORD-163795,CUST-05460,2026-12-19,329.16,1,5.0,Electronics,Debit Card,"Austin, US",Direct,2024-10-19,0,4.25,1,1
+ORD-164458,CUST-05521,2026-12-19,148.7,4,0.0,Beauty & Wellness,UPI / Digital Wallet,"London, UK",Email Campaign,2024-09-07,0,4.1,1,0
+ORD-165220,CUST-05586,2026-12-19,58.69,1,10.0,Apparel,PayPal,"Sydney, AU",Affiliate,2025-01-10,1,4.56,1,0
+ORD-165262,CUST-05588,2026-12-19,304.61,3,0.0,Sports & Outdoors,Credit Card,"Vancouver, CA",Direct,2025-06-19,1,4.86,0,0
+ORD-165362,CUST-05597,2026-12-19,272.4,1,10.0,Home & Kitchen,Debit Card,"Vancouver, CA",Direct,2025-07-22,0,4.77,1,0
+ORD-165551,CUST-05615,2026-12-19,89.7,2,0.0,Apparel,Credit Card,"London, UK",Email Campaign,2025-11-19,3,3.77,1,0
+ORD-166096,CUST-05660,2026-12-19,136.09,2,5.0,Home & Kitchen,PayPal,"Singapore, SG",Referral,2025-07-11,0,3.33,1,0
+ORD-166949,CUST-05728,2026-12-19,57.48,2,5.0,Subscription Box,PayPal,"Mumbai, IN",Paid Social,2025-03-16,1,4.34,0,0
+ORD-167084,CUST-05743,2026-12-19,184.33,1,15.0,Electronics,PayPal,"Austin, US",Direct,2025-12-17,0,3.63,1,0
+ORD-168237,CUST-05841,2026-12-19,325.9,4,0.0,Electronics,Debit Card,"San Francisco, US",Email Campaign,2025-05-22,0,3.5,1,0
+ORD-168313,CUST-05847,2026-12-19,37.47,1,10.0,Books & Media,UPI / Digital Wallet,"Berlin, DE",Affiliate,2024-12-01,2,3.7,0,0
+ORD-168460,CUST-05854,2026-12-19,36.36,2,10.0,Beauty & Wellness,Buy Now Pay Later,"Berlin, DE",Referral,2025-04-05,1,2.62,0,0
+ORD-168576,CUST-05868,2026-12-19,132.75,2,10.0,Sports & Outdoors,Credit Card,"London, UK",Organic Search,2025-05-11,0,4.18,1,0
+ORD-100297,CUST-00029,2026-12-20,93.39,1,0.0,Home & Kitchen,UPI / Digital Wallet,"Sydney, AU",Email Campaign,2025-01-01,1,4.14,0,0
+ORD-100690,CUST-00056,2026-12-20,86.76,1,5.0,Sports & Outdoors,UPI / Digital Wallet,"Manchester, UK",Organic Search,2025-10-15,1,4.17,0,0
+ORD-101087,CUST-00092,2026-12-20,166.33,3,0.0,Home & Kitchen,Credit Card,"Toronto, CA",Affiliate,2024-07-06,1,4.14,1,0
+ORD-101201,CUST-00099,2026-12-20,126.23,3,10.0,Apparel,UPI / Digital Wallet,"Singapore, SG",Direct,2025-02-28,0,4.34,1,0
+ORD-101264,CUST-00106,2026-12-20,1482.34,5,0.0,Electronics,UPI / Digital Wallet,"San Francisco, US",Referral,2025-03-24,1,4.59,0,0
+ORD-101835,CUST-00153,2026-12-20,76.99,2,0.0,Beauty & Wellness,Credit Card,"Manchester, UK",Organic Search,2026-03-15,0,1.41,0,0
+ORD-101863,CUST-00156,2026-12-20,136.13,2,15.0,Electronics,Credit Card,"Bengaluru, IN",Organic Search,2025-10-02,0,4.81,1,1
+ORD-102119,CUST-00183,2026-12-20,50.96,2,5.0,Subscription Box,UPI / Digital Wallet,"Austin, US",Email Campaign,2026-06-23,0,3.55,0,1
+ORD-102137,CUST-00184,2026-12-20,95.51,4,5.0,Subscription Box,PayPal,"London, UK",Referral,2024-11-18,0,4.32,1,0
+ORD-102174,CUST-00186,2026-12-20,408.17,2,5.0,Electronics,PayPal,"Berlin, DE",Referral,2025-03-12,1,3.49,1,0
+ORD-102222,CUST-00187,2026-12-20,54.3,2,10.0,Apparel,Credit Card,"Vancouver, CA",Email Campaign,2024-07-26,0,4.31,1,0
+ORD-102405,CUST-00199,2026-12-20,207.62,3,0.0,Sports & Outdoors,UPI / Digital Wallet,"London, UK",Organic Search,2026-04-02,1,4.29,1,0
+ORD-103164,CUST-00268,2026-12-20,82.36,2,10.0,Beauty & Wellness,UPI / Digital Wallet,"Chicago, US",Organic Search,2025-02-02,1,4.14,1,0
+ORD-104292,CUST-00385,2026-12-20,96.6,2,10.0,Apparel,UPI / Digital Wallet,"Vancouver, CA",Organic Search,2024-06-22,0,3.86,0,0
+ORD-106006,CUST-00529,2026-12-20,304.25,1,0.0,Sports & Outdoors,Credit Card,"Mumbai, IN",Referral,2024-09-25,1,4.45,1,0
+ORD-106020,CUST-00530,2026-12-20,50.91,2,0.0,Apparel,Debit Card,"Sydney, AU",Referral,2024-10-28,2,3.56,1,0
+ORD-106118,CUST-00538,2026-12-20,116.99,3,10.0,Beauty & Wellness,Credit Card,"San Francisco, US",Organic Search,2025-07-27,0,4.45,1,0
+ORD-106321,CUST-00553,2026-12-20,82.15,1,0.0,Beauty & Wellness,Debit Card,"Chicago, US",Organic Search,2024-07-23,1,3.97,1,0
+ORD-106631,CUST-00578,2026-12-20,95.3,2,0.0,Beauty & Wellness,Credit Card,"Chicago, US",Email Campaign,2024-10-12,0,4.43,1,0
+ORD-107029,CUST-00607,2026-12-20,205.14,3,0.0,Home & Kitchen,Credit Card,"Vancouver, CA",Organic Search,2025-07-24,0,4.62,1,0
+ORD-107281,CUST-00624,2026-12-20,106.06,1,5.0,Home & Kitchen,Credit Card,"Sydney, AU",Paid Social,2025-10-05,0,5.0,1,0
+ORD-108390,CUST-00715,2026-12-20,121.54,2,20.0,Apparel,Credit Card,"London, UK",Organic Search,2024-08-28,1,3.93,0,0
+ORD-108447,CUST-00718,2026-12-20,615.51,1,0.0,Electronics,UPI / Digital Wallet,"Bengaluru, IN",Direct,2024-09-17,0,3.67,1,0
+ORD-108995,CUST-00753,2026-12-20,144.15,2,0.0,Apparel,Debit Card,"Vancouver, CA",Direct,2024-08-23,0,4.01,1,0
+ORD-109726,CUST-00818,2026-12-20,57.42,1,10.0,Apparel,Credit Card,"Seattle, US",Organic Search,2025-08-23,0,3.92,0,0
+ORD-109793,CUST-00824,2026-12-20,52.2,1,10.0,Home & Kitchen,PayPal,"Bengaluru, IN",Organic Search,2024-11-13,0,3.75,1,0
+ORD-109945,CUST-00837,2026-12-20,25.62,1,0.0,Books & Media,Debit Card,"Chicago, US",Email Campaign,2024-11-02,0,3.02,1,0
+ORD-110072,CUST-00844,2026-12-20,67.29,1,0.0,Beauty & Wellness,UPI / Digital Wallet,"Manchester, UK",Affiliate,2025-02-12,1,4.28,0,0
+ORD-110564,CUST-00895,2026-12-20,114.51,2,10.0,Home & Kitchen,UPI / Digital Wallet,"Toronto, CA",Referral,2026-01-04,0,3.51,1,0
+ORD-112752,CUST-01087,2026-12-20,133.53,4,0.0,Subscription Box,PayPal,"Sydney, AU",Organic Search,2025-12-22,0,4.75,1,0
+ORD-112985,CUST-01104,2026-12-20,147.22,3,0.0,Beauty & Wellness,Credit Card,"Mumbai, IN",Referral,2025-01-24,1,3.72,1,0
+ORD-113117,CUST-01112,2026-12-20,97.14,3,10.0,Home & Kitchen,PayPal,"Bengaluru, IN",Organic Search,2026-03-20,1,3.55,1,0
+ORD-113146,CUST-01114,2026-12-20,66.53,3,0.0,Beauty & Wellness,UPI / Digital Wallet,"London, UK",Paid Social,2025-06-07,0,4.16,1,0
+ORD-113267,CUST-01125,2026-12-20,273.78,3,0.0,Home & Kitchen,Credit Card,"Austin, US",Paid Social,2025-04-04,1,5.0,1,0
+ORD-113501,CUST-01140,2026-12-20,21.73,1,25.0,Books & Media,Debit Card,"Seattle, US",Email Campaign,2025-04-12,0,3.22,1,0
+ORD-114204,CUST-01197,2026-12-20,177.58,5,5.0,Apparel,Credit Card,"San Francisco, US",Organic Search,2025-02-04,2,2.77,1,0
+ORD-114385,CUST-01210,2026-12-20,183.06,2,5.0,Home & Kitchen,Debit Card,"Mumbai, IN",Email Campaign,2025-11-13,1,5.0,1,0
+ORD-114443,CUST-01215,2026-12-20,49.53,2,5.0,Books & Media,Credit Card,"Singapore, SG",Paid Social,2024-08-06,0,3.12,1,0
+ORD-114742,CUST-01240,2026-12-20,81.37,4,0.0,Beauty & Wellness,Debit Card,"Mumbai, IN",Direct,2025-06-06,1,4.4,1,0
+ORD-115106,CUST-01272,2026-12-20,62.29,1,0.0,Subscription Box,Credit Card,"Chicago, US",Organic Search,2025-07-13,1,3.11,1,0
+ORD-115142,CUST-01274,2026-12-20,171.1,2,0.0,Sports & Outdoors,Debit Card,"San Francisco, US",Email Campaign,2025-03-19,0,4.36,0,0
+ORD-116614,CUST-01402,2026-12-20,34.06,3,15.0,Books & Media,UPI / Digital Wallet,"London, UK",Organic Search,2026-09-02,0,3.02,1,0
+ORD-117756,CUST-01503,2026-12-20,203.37,3,15.0,Home & Kitchen,PayPal,"Chicago, US",Referral,2025-06-02,0,4.36,1,1
+ORD-117867,CUST-01515,2026-12-20,85.13,2,20.0,Sports & Outdoors,PayPal,"Toronto, CA",Email Campaign,2025-12-07,1,3.17,0,0
+ORD-118160,CUST-01543,2026-12-20,84.92,2,10.0,Home & Kitchen,Credit Card,"Austin, US",Organic Search,2025-08-02,0,4.08,1,0
+ORD-118847,CUST-01602,2026-12-20,244.0,2,0.0,Electronics,Debit Card,"Bengaluru, IN",Affiliate,2025-04-21,0,4.4,1,0
+ORD-119059,CUST-01618,2026-12-20,88.24,2,15.0,Sports & Outdoors,Buy Now Pay Later,"Sydney, AU",Organic Search,2025-09-30,0,4.29,1,0
+ORD-119386,CUST-01644,2026-12-20,167.08,1,0.0,Home & Kitchen,Credit Card,"Austin, US",Paid Social,2025-09-04,0,5.0,0,0
+ORD-119789,CUST-01679,2026-12-20,78.16,3,0.0,Apparel,Debit Card,"Singapore, SG",Direct,2025-09-16,0,2.8,0,0
+ORD-119847,CUST-01685,2026-12-20,27.19,2,25.0,Books & Media,Debit Card,"London, UK",Paid Social,2026-04-16,1,3.96,1,0
+ORD-120889,CUST-01772,2026-12-20,330.34,2,0.0,Electronics,Credit Card,"Chicago, US",Referral,2024-10-27,1,5.0,1,0
+ORD-121693,CUST-01838,2026-12-20,358.34,3,5.0,Electronics,Debit Card,"Singapore, SG",Paid Social,2024-06-21,1,3.4,1,0
+ORD-121852,CUST-01852,2026-12-20,181.62,3,15.0,Electronics,UPI / Digital Wallet,"New York, US",Affiliate,2026-06-29,0,4.01,0,0
+ORD-122454,CUST-01898,2026-12-20,112.55,2,5.0,Beauty & Wellness,PayPal,"Berlin, DE",Direct,2025-02-13,0,3.75,1,0
+ORD-122691,CUST-01920,2026-12-20,131.55,2,15.0,Home & Kitchen,Credit Card,"Austin, US",Referral,2025-05-17,1,4.78,1,0
+ORD-123127,CUST-01953,2026-12-20,72.46,2,10.0,Beauty & Wellness,Credit Card,"Seattle, US",Paid Social,2025-05-04,1,5.0,1,0
+ORD-123512,CUST-01997,2026-12-20,157.2,4,10.0,Books & Media,Debit Card,"Seattle, US",Referral,2025-10-12,0,4.33,1,0
+ORD-123658,CUST-02008,2026-12-20,181.62,3,10.0,Home & Kitchen,UPI / Digital Wallet,"Seattle, US",Organic Search,2024-11-09,0,4.77,0,0
+ORD-124622,CUST-02080,2026-12-20,114.44,2,0.0,Sports & Outdoors,Debit Card,"Austin, US",Direct,2025-05-31,0,4.45,1,0
+ORD-124657,CUST-02081,2026-12-20,30.73,2,10.0,Beauty & Wellness,Credit Card,"London, UK",Organic Search,2025-06-18,1,4.41,1,0
+ORD-126475,CUST-02248,2026-12-20,112.9,2,0.0,Home & Kitchen,Buy Now Pay Later,"Mumbai, IN",Email Campaign,2024-10-10,0,4.7,0,0
+ORD-127794,CUST-02343,2026-12-20,202.24,3,20.0,Sports & Outdoors,UPI / Digital Wallet,"Manchester, UK",Organic Search,2025-10-02,1,3.99,0,0
+ORD-127966,CUST-02352,2026-12-20,91.32,1,0.0,Apparel,Credit Card,"Austin, US",Paid Social,2025-06-25,0,4.6,1,0
+ORD-128501,CUST-02380,2026-12-20,67.0,1,10.0,Beauty & Wellness,UPI / Digital Wallet,"Singapore, SG",Paid Social,2024-10-25,1,4.96,1,0
+ORD-129639,CUST-02475,2026-12-20,49.73,1,0.0,Books & Media,Credit Card,"Sydney, AU",Paid Social,2024-07-13,0,4.62,0,0
+ORD-129805,CUST-02491,2026-12-20,45.19,1,0.0,Subscription Box,Credit Card,"London, UK",Email Campaign,2024-08-03,0,4.01,1,0
+ORD-129938,CUST-02500,2026-12-20,40.16,1,5.0,Apparel,Credit Card,"Berlin, DE",Organic Search,2026-09-23,1,3.05,0,0
+ORD-130312,CUST-02532,2026-12-20,35.57,1,0.0,Apparel,Credit Card,"Berlin, DE",Email Campaign,2025-11-07,1,3.76,1,0
+ORD-130686,CUST-02559,2026-12-20,202.04,2,20.0,Sports & Outdoors,Debit Card,"Austin, US",Referral,2025-11-05,0,4.93,1,0
+ORD-130736,CUST-02567,2026-12-20,108.49,1,0.0,Electronics,Credit Card,"Vancouver, CA",Email Campaign,2024-12-05,0,4.45,1,1
+ORD-130953,CUST-02580,2026-12-20,572.38,4,15.0,Electronics,UPI / Digital Wallet,"Sydney, AU",Paid Social,2024-07-17,0,4.36,1,0
+ORD-132252,CUST-02690,2026-12-20,102.93,3,0.0,Subscription Box,Credit Card,"Bengaluru, IN",Direct,2025-01-06,1,3.65,0,0
+ORD-133036,CUST-02753,2026-12-20,36.2,2,15.0,Books & Media,UPI / Digital Wallet,"San Francisco, US",Direct,2025-12-21,1,4.54,1,0
+ORD-133426,CUST-02790,2026-12-20,83.48,1,0.0,Apparel,Debit Card,"London, UK",Paid Social,2025-03-01,0,5.0,1,0
+ORD-133943,CUST-02826,2026-12-20,91.65,1,20.0,Electronics,PayPal,"San Francisco, US",Paid Social,2025-11-07,1,2.79,1,0
+ORD-134739,CUST-02912,2026-12-20,101.12,2,25.0,Beauty & Wellness,Credit Card,"Berlin, DE",Organic Search,2025-10-27,0,3.92,1,0
+ORD-134835,CUST-02917,2026-12-20,345.14,3,25.0,Electronics,Credit Card,"Manchester, UK",Organic Search,2024-06-20,0,3.22,0,0
+ORD-135075,CUST-02936,2026-12-20,676.52,4,20.0,Electronics,Credit Card,"Sydney, AU",Paid Social,2025-03-09,1,3.46,1,0
+ORD-135363,CUST-02960,2026-12-20,154.5,1,5.0,Electronics,Credit Card,"New York, US",Paid Social,2025-07-05,1,4.48,1,0
+ORD-136886,CUST-03104,2026-12-20,225.44,2,0.0,Electronics,Buy Now Pay Later,"London, UK",Paid Social,2026-01-22,0,3.34,1,0
+ORD-137439,CUST-03153,2026-12-20,103.98,1,5.0,Home & Kitchen,PayPal,"Toronto, CA",Referral,2025-01-08,1,3.43,1,0
+ORD-138274,CUST-03241,2026-12-20,200.81,1,0.0,Home & Kitchen,PayPal,"London, UK",Paid Social,2026-08-07,1,3.9,0,0
+ORD-138315,CUST-03243,2026-12-20,236.54,2,10.0,Home & Kitchen,UPI / Digital Wallet,"Vancouver, CA",Referral,2025-02-18,0,4.34,1,0
+ORD-138948,CUST-03293,2026-12-20,123.97,3,5.0,Apparel,Debit Card,"Seattle, US",Affiliate,2024-07-30,0,4.62,1,0
+ORD-139049,CUST-03305,2026-12-20,122.59,1,10.0,Sports & Outdoors,Credit Card,"Austin, US",Referral,2025-04-28,1,3.95,1,0
+ORD-140314,CUST-03413,2026-12-20,30.05,1,5.0,Apparel,Credit Card,"Singapore, SG",Paid Social,2026-05-27,1,3.04,1,0
+ORD-140452,CUST-03428,2026-12-20,164.56,3,0.0,Home & Kitchen,Debit Card,"Singapore, SG",Affiliate,2025-06-06,0,4.44,1,0
+ORD-141038,CUST-03482,2026-12-20,59.74,3,0.0,Subscription Box,Credit Card,"Sydney, AU",Organic Search,2026-10-02,0,3.11,1,1
+ORD-141492,CUST-03521,2026-12-20,502.36,3,0.0,Electronics,PayPal,"Singapore, SG",Paid Social,2026-01-18,0,4.71,1,0
+ORD-141651,CUST-03536,2026-12-20,59.35,3,0.0,Books & Media,UPI / Digital Wallet,"San Francisco, US",Paid Social,2025-12-14,0,4.11,1,0
+ORD-141691,CUST-03540,2026-12-20,36.5,1,10.0,Beauty & Wellness,Debit Card,"London, UK",Referral,2025-07-29,0,4.22,1,0
+ORD-142489,CUST-03600,2026-12-20,101.25,1,0.0,Sports & Outdoors,Credit Card,"San Francisco, US",Organic Search,2024-10-30,0,4.3,1,0
+ORD-142519,CUST-03602,2026-12-20,61.65,3,10.0,Books & Media,UPI / Digital Wallet,"Manchester, UK",Affiliate,2025-10-13,0,3.54,0,0
+ORD-142900,CUST-03633,2026-12-20,68.6,2,5.0,Apparel,Credit Card,"Berlin, DE",Paid Social,2025-09-11,0,4.31,1,0
+ORD-143557,CUST-03690,2026-12-20,42.03,1,15.0,Subscription Box,Debit Card,"Chicago, US",Email Campaign,2024-10-08,0,3.95,1,0
+ORD-144393,CUST-03768,2026-12-20,59.51,1,0.0,Home & Kitchen,Debit Card,"Mumbai, IN",Paid Social,2025-11-23,1,3.78,1,0
+ORD-144454,CUST-03772,2026-12-20,255.19,1,0.0,Electronics,PayPal,"Seattle, US",Organic Search,2026-04-28,1,2.83,0,0
+ORD-144704,CUST-03790,2026-12-20,138.75,1,0.0,Home & Kitchen,Debit Card,"Toronto, CA",Organic Search,2025-04-10,1,3.96,1,0
+ORD-146407,CUST-03936,2026-12-20,70.16,2,5.0,Subscription Box,PayPal,"Bengaluru, IN",Organic Search,2025-10-11,0,4.54,1,1
+ORD-146709,CUST-03962,2026-12-20,93.11,4,0.0,Books & Media,Debit Card,"Singapore, SG",Referral,2025-03-13,0,4.17,1,0
+ORD-148096,CUST-04081,2026-12-20,67.01,4,25.0,Subscription Box,UPI / Digital Wallet,"New York, US",Paid Social,2024-09-07,0,3.69,1,0
+ORD-148339,CUST-04110,2026-12-20,107.68,1,0.0,Beauty & Wellness,Credit Card,"Singapore, SG",Paid Social,2025-11-27,0,5.0,1,0
+ORD-148455,CUST-04123,2026-12-20,33.94,2,5.0,Beauty & Wellness,Credit Card,"Manchester, UK",Paid Social,2026-02-20,0,4.05,1,0
+ORD-148701,CUST-04144,2026-12-20,146.23,4,5.0,Sports & Outdoors,UPI / Digital Wallet,"Manchester, UK",Organic Search,2025-07-04,0,4.41,0,0
+ORD-150526,CUST-04292,2026-12-20,55.26,2,0.0,Books & Media,Debit Card,"New York, US",Paid Social,2025-09-28,0,3.64,0,1
+ORD-151625,CUST-04385,2026-12-20,127.86,2,0.0,Beauty & Wellness,Debit Card,"Seattle, US",Organic Search,2025-07-13,0,4.34,1,0
+ORD-152916,CUST-04491,2026-12-20,112.53,2,10.0,Beauty & Wellness,UPI / Digital Wallet,"Mumbai, IN",Email Campaign,2024-11-10,0,5.0,1,0
+ORD-152974,CUST-04493,2026-12-20,87.73,3,0.0,Subscription Box,Credit Card,"Chicago, US",Referral,2024-09-10,0,4.72,1,0
+ORD-153210,CUST-04513,2026-12-20,117.53,3,0.0,Sports & Outdoors,Credit Card,"Bengaluru, IN",Paid Social,2025-03-28,0,4.55,1,0
+ORD-153744,CUST-04554,2026-12-20,89.3,2,0.0,Beauty & Wellness,Credit Card,"Toronto, CA",Referral,2025-09-22,2,4.46,1,0
+ORD-154327,CUST-04610,2026-12-20,67.98,2,5.0,Home & Kitchen,Credit Card,"Toronto, CA",Organic Search,2025-09-03,0,4.07,1,0
+ORD-154869,CUST-04667,2026-12-20,83.92,3,0.0,Apparel,Credit Card,"Berlin, DE",Organic Search,2025-02-27,0,3.56,1,0
+ORD-155229,CUST-04690,2026-12-20,211.3,6,10.0,Beauty & Wellness,Debit Card,"San Francisco, US",Organic Search,2025-04-18,1,4.7,1,0
+ORD-156648,CUST-04821,2026-12-20,63.49,3,0.0,Apparel,Debit Card,"London, UK",Organic Search,2025-07-20,1,3.43,0,0
+ORD-157236,CUST-04878,2026-12-20,56.41,1,10.0,Subscription Box,PayPal,"Bengaluru, IN",Referral,2025-11-30,0,3.93,1,0
+ORD-158096,CUST-04958,2026-12-20,84.02,3,20.0,Apparel,UPI / Digital Wallet,"Berlin, DE",Organic Search,2024-12-27,1,3.91,1,0
+ORD-158774,CUST-05020,2026-12-20,64.89,3,10.0,Beauty & Wellness,UPI / Digital Wallet,"Berlin, DE",Affiliate,2026-05-04,0,4.37,1,0
+ORD-160036,CUST-05126,2026-12-20,408.07,2,15.0,Electronics,Credit Card,"Chicago, US",Direct,2025-12-23,0,4.53,1,0
+ORD-160977,CUST-05216,2026-12-20,66.79,1,0.0,Beauty & Wellness,Credit Card,"Vancouver, CA",Direct,2024-08-29,0,4.67,1,0
+ORD-161088,CUST-05226,2026-12-20,259.11,3,0.0,Sports & Outdoors,Buy Now Pay Later,"Berlin, DE",Organic Search,2026-08-09,0,3.36,1,0
+ORD-161406,CUST-05252,2026-12-20,84.46,1,0.0,Beauty & Wellness,Credit Card,"Bengaluru, IN",Paid Social,2026-01-31,0,4.47,1,0
+ORD-161432,CUST-05254,2026-12-20,68.66,2,15.0,Books & Media,Debit Card,"Singapore, SG",Paid Social,2025-10-04,1,4.51,1,1
+ORD-162041,CUST-05300,2026-12-20,419.04,2,0.0,Electronics,Credit Card,"San Francisco, US",Direct,2024-12-30,0,4.14,1,0
+ORD-162290,CUST-05322,2026-12-20,175.74,2,0.0,Home & Kitchen,Credit Card,"Singapore, SG",Paid Social,2024-08-03,0,4.49,1,0
+ORD-162945,CUST-05374,2026-12-20,61.36,1,10.0,Apparel,PayPal,"New York, US",Email Campaign,2025-11-09,1,3.72,0,0
+ORD-163368,CUST-05419,2026-12-20,129.84,3,15.0,Home & Kitchen,Debit Card,"Bengaluru, IN",Paid Social,2025-02-03,0,2.92,1,0
+ORD-164991,CUST-05569,2026-12-20,167.29,5,0.0,Home & Kitchen,UPI / Digital Wallet,"Toronto, CA",Affiliate,2025-08-31,0,4.83,0,0
+ORD-165897,CUST-05650,2026-12-20,30.85,1,0.0,Books & Media,Credit Card,"Chicago, US",Organic Search,2025-06-25,0,5.0,1,0
+ORD-166674,CUST-05701,2026-12-20,33.17,1,0.0,Beauty & Wellness,Debit Card,"Seattle, US",Email Campaign,2025-05-29,0,4.94,1,0
+ORD-167009,CUST-05734,2026-12-20,18.19,1,5.0,Books & Media,UPI / Digital Wallet,"Manchester, UK",Email Campaign,2026-03-26,1,3.25,1,0
+ORD-167259,CUST-05763,2026-12-20,29.4,2,0.0,Home & Kitchen,UPI / Digital Wallet,"Singapore, SG",Direct,2026-02-07,1,3.54,0,0
+ORD-167601,CUST-05793,2026-12-20,92.61,4,20.0,Home & Kitchen,Credit Card,"London, UK",Organic Search,2024-10-29,0,5.0,1,0
+ORD-167902,CUST-05817,2026-12-20,113.98,2,5.0,Electronics,Credit Card,"San Francisco, US",Email Campaign,2025-11-22,0,2.99,1,0
+ORD-169031,CUST-05903,2026-12-20,200.31,2,10.0,Electronics,Credit Card,"Seattle, US",Email Campaign,2026-01-09,0,4.39,1,0
+ORD-169619,CUST-05952,2026-12-20,126.79,2,5.0,Home & Kitchen,PayPal,"Bengaluru, IN",Paid Social,2025-08-17,1,4.79,1,0
+ORD-170023,CUST-05987,2026-12-20,41.24,1,15.0,Beauty & Wellness,Buy Now Pay Later,"Sydney, AU",Organic Search,2025-10-18,0,5.0,1,0
+ORD-170049,CUST-05988,2026-12-20,76.4,1,0.0,Beauty & Wellness,Credit Card,"San Francisco, US",Direct,2024-09-29,1,3.96,1,0
+ORD-170206,CUST-05998,2026-12-20,43.85,1,10.0,Books & Media,Credit Card,"San Francisco, US",Affiliate,2026-07-16,0,3.88,0,0
